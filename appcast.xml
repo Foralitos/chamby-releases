@@ -10,5 +10,13 @@
     <link>https://raw.githubusercontent.com/Foralitos/chamby-releases/main/appcast.xml</link>
     <description>Actualizaciones de Chamby</description>
     <language>es</language>
+    <item>
+      <title>Versión 0.2.0</title>
+      <pubDate>Tue, 15 Dec 2026 23:32:12 -0600</pubDate>
+      <sparkle:version>202612152330</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Foralitos/chamby-releases/releases/download/v0.2.0/Chamby-0.2.0-arm64.dmg" type="application/octet-stream" sparkle:edSignature="RWS7opzRDWZ9fyjlV3Ozvv9HWIp5NjtEAL8dRvJM+lPN9F3Uf5T3ybCYePYHZ/d41Pdj/sJ8ARCijm0D3sbtAg==" length="2741233" />
+    </item>
   </channel>
 </rss>
