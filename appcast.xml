@@ -26,5 +26,13 @@
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/Foralitos/chamby-releases/releases/download/v0.2.1/Chamby-0.2.1-arm64.dmg" type="application/octet-stream" sparkle:edSignature="yvhBNXRcNSkaGAt424P2sFlpix0f7nAbz7EEvFYvfKLWcTBsNUoOkY4PpzxP1MFMFOTf2mGhOOFmi5tf5O1uBA==" length="2744076" />
     </item>
+    <item>
+      <title>Versión 0.3.0</title>
+      <pubDate>Wed, 16 Dec 2026 00:42:11 -0600</pubDate>
+      <sparkle:version>202612160040</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Foralitos/chamby-releases/releases/download/v0.3.0/Chamby-0.3.0-arm64.dmg" type="application/octet-stream" sparkle:edSignature="SnesfD9zPM9JLIVKknZLm5d6ER0/+pX9IH38/q0QShPBOwuSCzixR6bxn8xREW8rhWwPhvghJRg5Q+124zo9Dg==" length="2778473" />
+    </item>
   </channel>
 </rss>
