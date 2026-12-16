@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Versiones de Chamby para la actualización automática (Sparkle).
+  Cada release agrega un <item> con su versión, el DMG y su firma EdDSA.
+  Si la firma no coincide, la app rechaza la actualización.
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Chamby</title>
+    <link>https://raw.githubusercontent.com/Foralitos/chamby-releases/main/appcast.xml</link>
+    <description>Actualizaciones de Chamby</description>
+    <language>es</language>
+  </channel>
+</rss>
